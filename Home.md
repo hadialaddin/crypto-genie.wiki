@@ -1,3 +1,6 @@
+Author: Hadi Aladdin ([https://linktr.ee/hadialaddin](https://linktr.ee/hadialaddin))
+Social Media: @hadialaddin
+
 # ByBit Risk Monitor
 
 An automated Risk Management Monitoring Bot for ByBit cryptocurrencies exchange that forces all open positions to adhere to a specific risk ratio, defined per asset. It supports both Mainnet and Testnet.
